@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Правила сервера </title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: rgba(30, 41, 59, 0.85);
+            --border-color: #334155;
+            --accent-blue: #38bdf8;
+            --accent-gold: #fbbf24;
+            --accent-red: #f87171;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            background-image: 
+                radial-gradient(at 0% 0%, rgba(56, 189, 248, 0.12) 0px, transparent 50%),
+                radial-gradient(at 100% 100%, rgba(251, 191, 36, 0.08) 0px, transparent 50%);
+            background-attachment: fixed;
+            color: var(--text-main);
+            line-height: 1.6;
+            padding: 30px 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            padding: 30px 20px;
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            margin-bottom: 25px;
+            backdrop-filter: blur(8px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(251, 191, 36, 0.15);
+            color: var(--accent-gold);
+            border: 1px solid rgba(251, 191, 36, 0.3);
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            padding: 4px 12px;
+            border-radius: 20px;
+            margin-bottom: 12px;
+        }
+
+        h1 {
+            font-size: 28px;
+            font-weight: 800;
+            color: #ffffff;
+            letter-spacing: -0.5px;
+            margin-bottom: 8px;
+        }
+
+        p.subtitle {
+            color: var(--text-muted);
+            font-size: 15px;
+        }
+
+        .warning-box {
+            background: rgba(248, 113, 113, 0.1);
+            border-left: 4px solid var(--accent-red);
+            padding: 15px 20px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+            font-size: 14px;
+            color: #fca5a5;
+        }
+
+        .section-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 22px 25px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        .section-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--accent-blue);
+            margin-bottom: 16px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid var(--border-color);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .rule-item {
+            margin-bottom: 14px;
+            font-size: 14px;
+        }
+
+        .rule-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .rule-num {
+            font-weight: 700;
+            color: #ffffff;
+        }
+
+        .penalty {
+            display: inline-block;
+            margin-top: 4px;
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--accent-gold);
+            background: rgba(251, 191, 36, 0.1);
+            padding: 2px 8px;
+            border-radius: 4px;
+            border: 1px solid rgba(251, 191, 36, 0.2);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            padding: 15px;
+            color: var(--text-muted);
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <span class="badge">STREAM SERVER</span>
+        <h1>ПРАВИЛА И РЕГЛАМЕНТ СЕРВЕРА</h1>
+        <p class="subtitle">Trolleybus FS — Garry's Mod</p>
+    </header>
+
+    <div class="warning-box">
+        <strong>ВНИМАНИЕ:</strong> Настоящие правила обязательны к исполнению всеми игроками. Нахождение на сервере означает ваше полное согласие с данным сводом.
+    </div>
+
+    <div class="section-card">
+        <div class="section-title">1. ОБЩИЕ ПОЛОЖЕНИЯ И ОБЩЕНИЕ</div>
+        <div class="rule-item">
+            <span class="rule-num">1.1.</span> Оскорбления, провокации и рознь в текстовом и голосовом чатах строго запрещены.
+            <br><span class="penalty">Наказание: Мут 30-60 мин → Бан на 1 день</span>
+        </div>
+        <div class="rule-item">
+            <span class="rule-num">1.2.</span> Запрещен спам, флуд, микрофонный шум и использование софта для изменения голоса.
+            <br><span class="penalty">Наказание: Предупреждение → Мут 30 мин → Кик</span>
+        </div>
+        <div class="rule-item">
+            <span class="rule-num">1.3.</span> Никнейм должен быть читаемым, без мата, рекламы и оскорблений.
+            <br><span class="penalty">Наказание: Предупреждение → Кик → Бан на 1 день</span>
+        </div>
+        <div class="rule-item">
+            <span class="rule-num">1.4.</span> Реклама сторонних проектов, серверов и стримов без согласования запрещена.
+            <br><span class="penalty">Наказание: Бан от 7 дней до Пермабана</span>
+        </div>
+    </div>
+
+    <div class="section-card">
+        <div class="section-title">2. СТРИМ-ДИСЦИПЛИНА</div>
+        <div class="rule-item">
+            <span class="rule-num">2.1.</span> Стримснайпинг (намеренное преследование стримера, перекрытие дороги, тараны) запрещен.
+            <br><span class="penalty">Наказание: Бан на время стрима → Бан на 7 дней → Пермабан</span>
+        </div>
+        <div class="rule-item">
+            <span class="rule-num">2.2.</span> Помехи съемке (создание пробок перед камерой, прыжки под колеса) запрещены.
+            <br><span class="penalty">Наказание: Кик → Бан на время стрима</span>
+        </div>
+        <div class="rule-item">
+            <span class="rule-num">2.3.</span> Запрещено засорять чат вопросами, не относящимися к движению, во время сценарных рейсов.
+            <br><span class="penalty">Наказание: Предупреждение → Мут 15 мин</span>
+        </div>
+    </div>
+
+    <div class="section-card">
+        <div class="section-title">3. СПАВН И ЭКСПЛУАТАЦИЯ ПОДВИЖНОГО СОСТАВА (ПС)</div>
+        <div class="rule-item">
+            <span class="rule-num">3.1.</span> Спавн троллейбусов разрешен <strong>СТРОГО В ДЕПО</strong> или на официальных конечных станциях.
+            <br><span class="penalty">Наказание: Удаление ПС → Кик</span>
+        </div>
+        <div class="rule-item">
+            <span class="rule-num">3.2.</span> Запрещен спавн нескольких ПС друг в друга или сцепка без причины.
+            <br><span class="penalty">Наказание: Удаление ПС → Кик → Бан на 1 день</span>
+        </div>
+        <div class="rule-item">
+            <span class="rule-num">3.3.</span> Игрок обязан убрать троллейбус при выходе с сервера, вылете или поломке.
+            <br><span class="penalty">Наказание: Удаление ПС → Предупреждение</span>
+        </div>
+    </div>
+
+    <div class="section-card">
+        <div class="section-title">4. ПРАВИЛА ДВИЖЕНИЯ (ПДД) И РАБОТА С КС</div>
+        <div class="rule-item">
+            <span class="rule-num">4.1.</span> Движение строго по своей полосе. Выезд на встречную полосу без крайней необходимости запрещен.
+            <br><span class="penalty">Наказание: Предупреждение → Кик → Бан на 1 день</span>
+        </div>
+        <div class="rule-item">
+            <span class="rule-num">4.2.</span> Ограничение скорости: до 50–60 км/ч на перегонах и не более 15–20 км/ч на стрелках/крестовинах.
+            <br><span class="penalty">Наказание: Предупреждение → Кик</span>
+        </div>
+        <div class="rule-item">
+            <span class="rule-num">4.3.</span> Нарушение правил проезда стрелок (обесточенный/токовый ход), приводящее к сходу штанг.
+            <br><span class="penalty">Наказание: Предупреждение → Спавн в депо</span>
+        </div>
+    </div>
+
+    <div class="section-card">
+        <div class="section-title">5. МАРШРУТНАЯ ДИСЦИПЛИНА И ИНТЕРВАЛЫ</div>
+        <div class="rule-item">
+            <span class="rule-num">5.1.</span> Выход на маршрут без согласования в чате или с диспетчером запрещен.
+            <br><span class="penalty">Наказание: Возврат в депо → Кик</span>
+        </div>
+        <div class="rule-item">
+            <span class="rule-num">5.2.</span> Соблюдайте интервал не менее 100–150 метров (1–2 остановки) между троллейбусами.
+            <br><span class="penalty">Наказание: Предупреждение → Задержка на остановке</span>
+        </div>
+        <div class="rule-item">
+            <span class="rule-num">5.3.</span> Обгон попутного ПС запрещен (исключение: передний ПС неисправен или стоит на аварийке).
+            <br><span class="penalty">Наказание: Предупреждение → Кик</span>
+        </div>
+    </div>
+
+    <div class="section-card">
+        <div class="section-title">6. ВНЕШТАТНЫЕ СИТУАЦИИ И СХОД ШТАНГ</div>
+        <div class="rule-item">
+            <span class="rule-num">6.1.</span> При сходе штанг водитель обязан включить аварийную сигнализацию и встать на ручной тормоз.
+            <br><span class="penalty">Наказание: Предупреждение → Кик</span>
+        </div>
+        <div class="rule-item">
+            <span class="rule-num">6.2.</span> Запрещено оставлять обесточенный троллейбус посреди дороги более 2 минут.
+            <br><span class="penalty">Наказание: Удаление ПС → Кик</span>
+        </div>
+        <div class="rule-item">
+            <span class="rule-num">6.3.</span> Таран или агрессивный объезд стоящего на аварийке троллейбуса запрещен.
+            <br><span class="penalty">Наказание: Предупреждение → Бан на 1 день</span>
+        </div>
+    </div>
+
+    <div class="section-card">
+        <div class="section-title">7. ПАССАЖИРОПЕРЕВОЗКИ И ТАРАН</div>
+        <div class="rule-item">
+            <span class="rule-num">7.1.</span> Намеренный таран (Griefing) других троллейбусов или игроков запрещен.
+            <br><span class="penalty">Наказание: Бан от 3 до 7 дней → Пермабан</span>
+        </div>
+        <div class="rule-item">
+            <span class="rule-num">7.2.</span> Посадка и высадка производятся только на остановках после полной остановки ПС.
+            <br><span class="penalty">Наказание: Предупреждение → Кик</span>
+        </div>
+        <div class="rule-item">
+            <span class="rule-num">7.3.</span> Движение с открытыми дверями строго запрещено.
+            <br><span class="penalty">Наказание: Предупреждение → Кик</span>
+        </div>
+    </div>
+
+    <div class="section-card">
+        <div class="section-title">8. ИСПОЛЬЗОВАНИЕ PHYSGUN / TOOLGUN</div>
+        <div class="rule-item">
+            <span class="rule-num">8.1.</span> Запрещено трогать физганом чужую технику или игроков без их согласия.
+            <br><span class="penalty">Наказание: Бан на 3 дня → Бан на 14 дней</span>
+        </div>
+        <div class="rule-item">
+            <span class="rule-num">8.2.</span> Запрещено «летать» на физгане, замораживать объекты в воздухе и строить баррикады.
+            <br><span class="penalty">Наказание: Кик → Бан на 1 день</span>
+        </div>
+        <div class="rule-item">
+            <span class="rule-num">8.3.</span> Physgun разрешен <strong>ТОЛЬКО</strong> для личного ПС при застревании или поправке штанг.
+            <br><span class="penalty">Наказание: Лишение доступных инструментов</span>
+        </div>
+    </div>
+
+    <div class="section-card">
+        <div class="section-title">9. ДИСЦИПЛИНА И АДМИНИСТРАЦИЯ</div>
+        <div class="rule-item">
+            <span class="rule-num">9.1.</span> Указания стримера и назначенного диспетчера обязательны к исполнению.
+            <br><span class="penalty">Наказание: Кик → Бан на время стрима</span>
+        </div>
+        <div class="rule-item">
+            <span class="rule-num">9.2.</span> Споры с администрацией в общем чате во время стрима запрещены.
+            <br><span class="penalty">Наказание: Мут 60 мин → Бан на время стрима</span>
+        </div>
+        <div class="rule-item">
+            <span class="rule-num">9.3.</span> Систематическое нарушение правил ведет к прогрессивному увеличению срока бана.
+            <br><span class="penalty">Наказание: Пермабан</span>
+        </div>
+    </div>
+
+    <div class="section-card">
+        <div class="section-title">10. ПОРЯДОК РАЗБОРА НАРУШЕНИЙ</div>
+        <div class="rule-item">
+            <span class="rule-num">10.1.</span> Администратор имеет право выдать моментальный бан/кик без предупреждения, если нарушение прямо срывает стрим.
+        </div>
+        <div class="rule-item">
+            <span class="rule-num">10.2.</span> Все апелляции и подача доказательств принимаются строго после окончания трансляции в Discord / Telegram.
+        </div>
+    </div>
+
+    <footer>
+        Trolleybus FS Stream Server &copy; 2026
+    </footer>
+
+</div>
+
+</body>
+</html>
